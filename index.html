@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Atelier Nord — Objects for slower living</title>
+<meta name="description" content="Small-batch lighting, seating, ceramics and textiles, made by hand in Northern Europe." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2317150f'/%3E%3Cpath d='M9 23 16 9l7 14' stroke='%23f6f3ee' stroke-width='2' fill='none'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- ───────────────────────── announcement ───────────────────────── -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <div class="ticker__group">
+      <span>Free carbon-neutral shipping over $150</span><i>✳</i>
+      <span>Handmade in small batches</span><i>✳</i>
+      <span>30-day returns, no questions</span><i>✳</i>
+    </div>
+    <div class="ticker__group">
+      <span>Free carbon-neutral shipping over $150</span><i>✳</i>
+      <span>Handmade in small batches</span><i>✳</i>
+      <span>30-day returns, no questions</span><i>✳</i>
+    </div>
+  </div>
+</div>
+
+<!-- ───────────────────────── header ───────────────────────── -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a class="brand" href="#top">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26 16 5l10 21" /></svg>
+      <span>Atelier Nord</span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#collection">Collection</a>
+      <a href="#story">Our story</a>
+      <a href="#journal">Journal</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn" type="button" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      </button>
+      <button class="icon-btn cart-btn" type="button" id="cartOpen" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="cart-count" id="cartCount" data-empty="true">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ───────────────────────── hero ───────────────────────── -->
+  <section class="hero">
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow load" style="--d:0ms">
+          <i class="dot"></i> New collection — Autumn 2026
+        </p>
+
+        <h1 class="hero__title">
+          <span class="line"><span class="word" style="--d:120ms">Objects</span></span>
+          <span class="line"><span class="word" style="--d:220ms">for slower</span></span>
+          <span class="line"><span class="word italic" style="--d:320ms">living.</span></span>
+        </h1>
+
+        <p class="hero__lede load" style="--d:460ms">
+          Lighting, seating and stoneware made in small batches by nine workshops
+          across Northern Europe. Built to be kept, repaired and handed down.
+        </p>
+
+        <div class="hero__cta load" style="--d:560ms">
+          <a href="#collection" class="btn btn--solid">
+            Shop the collection
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#story" class="btn btn--ghost">Meet the makers</a>
+        </div>
+
+        <dl class="hero__stats load" style="--d:660ms">
+          <div><dt>Workshops</dt><dd>09</dd></div>
+          <div><dt>Made by hand</dt><dd>100%</dd></div>
+          <div><dt>Since</dt><dd>2014</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero__media">
+        <figure class="hero__frame" data-parallax>
+          <img src="assets/img/hero.png" alt="Oak bench with a ceramic vase and linen throw in a sunlit room" width="1024" height="1280" />
+        </figure>
+        <div class="hero__badge load" style="--d:760ms">
+          <span class="hero__badge-num">№ 07</span>
+          <span class="hero__badge-txt">The quiet<br />living edit</span>
+        </div>
+        <div class="hero__scroll" aria-hidden="true"><span>Scroll</span><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── marquee ───────────────────────── -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__row">
+      <div class="marquee__group">
+        <span>Lighting</span><i>✳</i><span>Seating</span><i>✳</i><span>Ceramics</span><i>✳</i>
+        <span>Textiles</span><i>✳</i><span>Objects</span><i>✳</i>
+      </div>
+      <div class="marquee__group">
+        <span>Lighting</span><i>✳</i><span>Seating</span><i>✳</i><span>Ceramics</span><i>✳</i>
+        <span>Textiles</span><i>✳</i><span>Objects</span><i>✳</i>
+      </div>
+    </div>
+  </div>
+
+  <!-- ───────────────────────── collection ───────────────────────── -->
+  <section class="collection" id="collection">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-reveal><i class="dot"></i> The collection</p>
+        <h2 class="section-title" data-reveal style="--d:60ms">Eight pieces, chosen slowly.</h2>
+      </div>
+      <p class="section-note" data-reveal style="--d:120ms">
+        Every item is photographed in our studio in Copenhagen.
+        Nothing here is mass produced.
+      </p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter by category" data-reveal>
+      <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="Lighting" aria-pressed="false">Lighting</button>
+      <button class="chip" data-filter="Seating" aria-pressed="false">Seating</button>
+      <button class="chip" data-filter="Ceramics" aria-pressed="false">Ceramics</button>
+      <button class="chip" data-filter="Textiles" aria-pressed="false">Textiles</button>
+      <button class="chip" data-filter="Objects" aria-pressed="false">Objects</button>
+      <span class="filters__count" id="resultCount">8 pieces</span>
+    </div>
+
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <p class="grid__empty" id="gridEmpty" hidden>No pieces in this category yet.</p>
+  </section>
+
+  <!-- ───────────────────────── story ───────────────────────── -->
+  <section class="story" id="story">
+    <div class="story__inner">
+      <div class="story__media" data-reveal>
+        <div class="story__imgwrap">
+          <img src="assets/img/mirror.png" alt="Round oak-framed mirror leaning against a plaster wall" width="1024" height="1024" data-parallax="0.06" />
+        </div>
+        <span class="story__tag">Birkedal Studio<br />Jutland, DK</span>
+      </div>
+
+      <div class="story__copy">
+        <p class="eyebrow" data-reveal><i class="dot"></i> Our story</p>
+        <h2 class="story__title" data-reveal style="--d:60ms">
+          We buy from the bench, <em>not</em> from the catalogue.
+        </h2>
+        <p data-reveal style="--d:120ms">
+          Each workshop we work with has fewer than six people. We visit twice a
+          year, order in small runs, and pay upfront — which is why pieces sell out
+          and why the makers can keep working the way they do.
+        </p>
+        <ul class="story__list">
+          <li data-reveal style="--d:180ms"><span>01</span> Nine independent workshops, no factories.</li>
+          <li data-reveal style="--d:240ms"><span>02</span> Natural materials, left unfinished where possible.</li>
+          <li data-reveal style="--d:300ms"><span>03</span> Spare parts and repairs, free, for ten years.</li>
+        </ul>
+        <a href="#collection" class="link-arrow" data-reveal style="--d:360ms">
+          Read the full story
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── journal / quote ───────────────────────── -->
+  <section class="quote" id="journal">
+    <blockquote data-reveal>
+      <p>“The lamp arrived wrapped in newspaper and a handwritten note. I have never
+      kept a receipt so carefully.”</p>
+      <cite>— Ingrid M., Oslo</cite>
+    </blockquote>
+  </section>
+
+  <!-- ───────────────────────── newsletter ───────────────────────── -->
+  <section class="signup">
+    <div class="signup__inner">
+      <div data-reveal>
+        <h2 class="signup__title">Restocks, first.</h2>
+        <p>One letter a month. New pieces, workshop notes, nothing else.</p>
+      </div>
+      <form class="signup__form" id="signupForm" novalidate data-reveal style="--d:80ms">
+        <label class="sr-only" for="email">Email address</label>
+        <input id="email" type="email" placeholder="you@studio.com" required />
+        <button class="btn btn--solid" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ───────────────────────── footer ───────────────────────── -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a class="brand" href="#top">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26 16 5l10 21" /></svg>
+        <span>Atelier Nord</span>
+      </a>
+      <p>Objects for slower living.<br />Copenhagen, Denmark.</p>
+    </div>
+    <nav class="footer__col" aria-label="Shop">
+      <h3>Shop</h3>
+      <a href="#collection">Lighting</a><a href="#collection">Seating</a><a href="#collection">Ceramics</a><a href="#collection">Textiles</a>
+    </nav>
+    <nav class="footer__col" aria-label="Studio">
+      <h3>Studio</h3>
+      <a href="#story">Our story</a><a href="#story">Workshops</a><a href="#journal">Journal</a><a href="#collection">Care &amp; repair</a>
+    </nav>
+    <nav class="footer__col" aria-label="Help">
+      <h3>Help</h3>
+      <a href="#collection">Shipping</a><a href="#collection">Returns</a><a href="#collection">Contact</a><a href="#collection">Privacy</a>
+    </nav>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 Atelier Nord</span>
+    <span>Built by hand, too.</span>
+  </div>
+</footer>
+
+<!-- ───────────────────────── cart drawer ───────────────────────── -->
+<div class="overlay" id="overlay" hidden></div>
+
+<aside class="cart" id="cart" aria-label="Shopping bag" aria-hidden="true">
+  <div class="cart__head">
+    <h2>Your bag <span id="cartQty">(0)</span></h2>
+    <button class="icon-btn" type="button" id="cartClose" aria-label="Close cart">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <div class="cart__ship">
+    <p id="shipMsg">Add $150.00 more for free shipping</p>
+    <div class="cart__bar"><i id="shipBar" style="width:0%"></i></div>
+  </div>
+
+  <div class="cart__items" id="cartItems"></div>
+
+  <div class="cart__empty" id="cartEmpty">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+    <p>Your bag is empty.</p>
+    <button class="btn btn--ghost" type="button" id="cartBrowse">Browse the collection</button>
+  </div>
+
+  <div class="cart__foot" id="cartFoot">
+    <div class="cart__row"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+    <div class="cart__row cart__row--muted"><span>Shipping</span><span id="cartShipping">—</span></div>
+    <button class="btn btn--solid btn--block" type="button" id="checkout">Checkout</button>
+    <p class="cart__fine">Taxes calculated at checkout. Demo store — no payment is taken.</p>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
